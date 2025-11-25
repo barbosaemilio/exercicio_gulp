@@ -1,0 +1,1 @@
+{"version":3,"sources":["main.scss","home/barbosaemilio/projeto%20EBAC/exercicio_gulp/source/styles/variaveis.scss"],"names":[],"mappings":"AAEA;EACI,kBCHQ","sourcesContent":["@use 'variaveis';\n\nbody {\n    background-color: variaveis.$cor-fundo;\n}","$cor-fundo: #66d31e"],"file":"../main.css"}
